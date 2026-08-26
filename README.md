@@ -12,7 +12,7 @@ composer require spryker-feature/prices
 
 ## Optional modules
 - [CartCurrencyConnector ^1.2.0](https://github.com/spryker/cart-currency-connector) (Connector)
-- [PriceCartConnector ^6.13.0](https://github.com/spryker/price-cart-connector) (Connector)
+- [PriceCartConnector ^6.14.0](https://github.com/spryker/price-cart-connector) (Connector)
 - [PriceCartConnectorExtension ^1.1.0](https://github.com/spryker/price-cart-connector-extension) (Extension)
 - [PriceProductMerchantCommissionConnector ^1.0.0](https://github.com/spryker/price-product-merchant-commission-connector) (Connector)
 - [PriceProductVolumesRestApi ^1.2.0](https://github.com/spryker/price-product-volumes-rest-api) (Legacy Glue)
